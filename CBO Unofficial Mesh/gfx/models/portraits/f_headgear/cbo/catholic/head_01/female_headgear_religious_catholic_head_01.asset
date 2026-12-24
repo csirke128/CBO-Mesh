@@ -1,5 +1,5 @@
 pdxmesh = {
-	name = "cbo_female_headgear_religious_catholic_head_01_mesh"
+	name = "female_headgear_religious_catholic_head_01_mesh"
 	file = "female_headgear_religious_catholic_head_01.mesh"
 
 	meshsettings = {
@@ -14,7 +14,7 @@ pdxmesh = {
 }
 
 entity = {
-	name = "cbo_female_headgear_religious_catholic_head_01_entity"
-	pdxmesh = "cbo_female_headgear_religious_catholic_head_01_mesh"
+	name = "female_headgear_religious_catholic_head_01_entity"
+	pdxmesh = "female_headgear_religious_catholic_head_01_mesh"
 
 }
