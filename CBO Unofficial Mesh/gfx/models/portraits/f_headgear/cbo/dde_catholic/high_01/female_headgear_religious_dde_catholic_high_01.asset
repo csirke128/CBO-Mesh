@@ -1,5 +1,5 @@
 pdxmesh = {
-	name = "cbo_female_headgear_religious_dde_catholic_high_01_mesh"
+	name = "female_headgear_religious_dde_catholic_high_01_mesh"
 	file = "female_headgear_religious_dde_catholic_high_01.mesh"
 
 	meshsettings = {
@@ -14,8 +14,8 @@ pdxmesh = {
 }
 
 entity = {
-	name = "cbo_female_headgear_religious_dde_catholic_high_01_entity"
-	pdxmesh = "cbo_female_headgear_religious_dde_catholic_high_01_mesh"
+	name = "female_headgear_religious_dde_catholic_high_01_entity"
+	pdxmesh = "female_headgear_religious_dde_catholic_high_01_mesh"
 
 	game_data = {
         portrait_entity_user_data = {

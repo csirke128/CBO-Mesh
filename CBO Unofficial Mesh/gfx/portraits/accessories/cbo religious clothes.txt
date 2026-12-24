@@ -33,7 +33,7 @@ female_clothes_religious_catholic_high_01 = {
 	set_tags = "breasts_clothed_revealing_2"
 	entity = { required_tags = "undressed"		shared_pose_entity = torso }
 	entity = { required_tags = "revealing_2"		shared_pose_entity = torso		entity = f_clothes_rev_2_catholic_high_01_entity }
-	entity = { required_tags = ""		shared_pose_entity = torso		entity = cbo_female_clothes_religious_catholic_high_01_entity }
+	entity = { required_tags = ""		shared_pose_entity = torso		entity = female_clothes_religious_catholic_high_01_entity }
 }
 
 ## DDE Catholic Religious Clothes ##
@@ -74,7 +74,7 @@ female_clothes_religious_orthodox_high_01 = {
 	set_tags = "breasts_clothed_revealing_2"
 	entity = { required_tags = "undressed"		shared_pose_entity = torso }
 	entity = { required_tags = "revealing_2"		shared_pose_entity = torso		entity = f_clothes_rev_2_orthodox_high_01_entity }
-	entity = { required_tags = ""		shared_pose_entity = torso		entity = cbo_female_clothes_religious_orthodox_high_01_entity }
+	entity = { required_tags = ""		shared_pose_entity = torso		entity = female_clothes_religious_orthodox_high_01_entity }
 }
 
 female_clothes_religious_orthodox_head_01_common = {
