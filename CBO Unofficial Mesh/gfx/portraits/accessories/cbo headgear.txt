@@ -5,7 +5,7 @@
 
 female_headgear_religious_catholic_head_01 = {
 	set_tags = "cap,crown"
-	entity = { required_tags = ""			shared_pose_entity = head		entity = female_headgear_religious_catholic_head_01_entity }
+	entity = { required_tags = ""			shared_pose_entity = head		entity = cbo_female_headgear_religious_catholic_head_01_entity }
 }
 
 ## DDE CATHOLIC ##
@@ -17,7 +17,7 @@ cbo_female_headgear_catholic_devoted_01 = {
 
 female_headgear_religious_dde_catholic_high_01 = {
 	set_tags = "crown"
-	entity = { required_tags = ""			shared_pose_entity = head		entity = female_headgear_religious_dde_catholic_high_01_entity }
+	entity = { required_tags = ""			shared_pose_entity = head		entity = cbo_female_headgear_religious_dde_catholic_high_01_entity }
 }
 
 female_headgear_religious_orthodox_high_01 = {
